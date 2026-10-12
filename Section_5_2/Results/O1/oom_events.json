@@ -1,0 +1,175 @@
+{
+  "points": [
+    {
+      "case_id": "picusentry_84d4e0152202578c",
+      "display_name": "keccak256-circom-af3e898/absorb_test",
+      "stage": "constraint",
+      "signals": 2248896,
+      "seconds": 22.120942223002203,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_84d4e0152202578c",
+      "display_name": "keccak256-circom-af3e898/absorb_test",
+      "stage": "computation",
+      "signals": 2248896,
+      "seconds": 11.007511841948144,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_502bc47473792374",
+      "display_name": "keccak256-circom-af3e898/final_test",
+      "stage": "constraint",
+      "signals": 2253232,
+      "seconds": 20.925432681979146,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_502bc47473792374",
+      "display_name": "keccak256-circom-af3e898/final_test",
+      "stage": "computation",
+      "signals": 2253232,
+      "seconds": 11.270958729961421,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_a7fdcf9628e95ca1",
+      "display_name": "keccak256-circom-af3e898/keccak_256_256_test",
+      "stage": "constraint",
+      "signals": 2255600,
+      "seconds": 6.6763722989708185,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_8ef6b3ca8920c4b3",
+      "display_name": "keccak256-circom-af3e898/keccak_32_256_test",
+      "stage": "constraint",
+      "signals": 2254928,
+      "seconds": 15.172992745006923,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_8ef6b3ca8920c4b3",
+      "display_name": "keccak256-circom-af3e898/keccak_32_256_test",
+      "stage": "computation",
+      "signals": 2254928,
+      "seconds": 11.071819885983132,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_016c9c03250807a4",
+      "display_name": "keccak256-circom-af3e898/keccakf_test",
+      "stage": "constraint",
+      "signals": 2238080,
+      "seconds": 25.42518982302863,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_016c9c03250807a4",
+      "display_name": "keccak256-circom-af3e898/keccakf_test",
+      "stage": "computation",
+      "signals": 2238080,
+      "seconds": 12.125122572062537,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_3d9a38b368d2211c",
+      "display_name": "ed25519-099d19c-fixed/scalarmul",
+      "stage": "modeling",
+      "signals": 5567797,
+      "seconds": 791.2449572086334,
+      "status": "OOM",
+      "time_method": "Journal realtime timestamp minus modeling progress file modification time (approximate)"
+    },
+    {
+      "case_id": "picusentry_56b033e804751580",
+      "display_name": "maci-9b1b1a6-fixed/batchUpdateStateTree_32",
+      "stage": "modeling",
+      "signals": 1161263,
+      "seconds": 1777.5099205970764,
+      "status": "OOM",
+      "time_method": "Journal realtime timestamp minus modeling progress file modification time (approximate)"
+    },
+    {
+      "case_id": "picusentry_b9f3d392ef30a504",
+      "display_name": "maci-9b1b1a6-fixed/batchUpdateStateTree_32_batch16",
+      "stage": "modeling",
+      "signals": 2297479,
+      "seconds": 520.7794699668884,
+      "status": "OOM",
+      "time_method": "Journal realtime timestamp minus modeling progress file modification time (approximate)"
+    },
+    {
+      "case_id": "picusentry_4c74315efacb9bc5",
+      "display_name": "maci-9b1b1a6-fixed/batchUpdateStateTree_large",
+      "stage": "constraint",
+      "signals": 788051,
+      "seconds": 47.53273875499144,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_4c74315efacb9bc5",
+      "display_name": "maci-9b1b1a6-fixed/batchUpdateStateTree_large",
+      "stage": "computation",
+      "signals": 788051,
+      "seconds": 29.94754857197404,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_219df4205a3d3b03",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_32",
+      "stage": "constraint",
+      "signals": 559471,
+      "seconds": 48.04994183394592,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_219df4205a3d3b03",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_32",
+      "stage": "computation",
+      "signals": 559471,
+      "seconds": 39.77520884294063,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_5e4f73f3dc8650e5",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_32_batch256",
+      "stage": "modeling",
+      "signals": 11765156,
+      "seconds": 481.1637935638428,
+      "status": "OOM",
+      "time_method": "Journal realtime timestamp minus modeling progress file modification time (approximate)"
+    },
+    {
+      "case_id": "picusentry_8cf878f484004fba",
+      "display_name": "aes-circom-0784f74/gfmul_int_test",
+      "stage": "computation",
+      "signals": 154114,
+      "seconds": 180.26660120801535,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_ec9634c2abab3b5a",
+      "display_name": "aes-circom-0784f74/polyval_test",
+      "stage": "constraint",
+      "signals": 618888,
+      "seconds": 369.04983853700105,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+case_id,issue,variant,compiler,optimization,path,checks,sha256
+issue393_buggy_2.1.8,393,buggy,2.1.8,O0,Section_5_1/Cases/393.circom,computation,a0b024d08be6d9de97071f02725a11e091ec5eb918ff3be4d84b83ac64bdff78
+issue393_fixed_2.2.0,393,fixed,2.2.0,O0,Section_5_1/Cases/393.circom,computation,a0b024d08be6d9de97071f02725a11e091ec5eb918ff3be4d84b83ac64bdff78
+issue288_buggy_2.1.8,288,buggy,2.1.8,O0,Section_5_1/Cases/288.circom,computation,94e5ac0608c834c4023563caa815eccbd142ac15f90756841803d97e27864853
+issue288_fixed_2.2.0,288,fixed,2.2.0,O0,Section_5_1/Cases/288.circom,computation,94e5ac0608c834c4023563caa815eccbd142ac15f90756841803d97e27864853
+issue283_buggy_2.1.8,283,buggy,2.1.8,O0,Section_5_1/Cases/283.circom,computation,ab451ee4af45358fc0026114ff9fc5c808105f892c9d3093786ca8564ea41239
+issue283_fixed_2.2.0,283,fixed,2.2.0,O0,Section_5_1/Cases/283.circom,computation,ab451ee4af45358fc0026114ff9fc5c808105f892c9d3093786ca8564ea41239
+issue270_buggy_2.1.8,270,buggy,2.1.8,O0,Section_5_1/Cases/270.circom,computation,f808e8a76d0643278beedba1e2be1717976d3ff61a2ccf624b33309f852c6d87
+issue270_fixed_2.2.0,270,fixed,2.2.0,O0,Section_5_1/Cases/270.circom,computation,f808e8a76d0643278beedba1e2be1717976d3ff61a2ccf624b33309f852c6d87
+issue245_buggy_2.1.6,245,buggy,2.1.6,O0,Section_5_1/Cases/245.circom,computation,21b3332b6bb2db23254114b4248e181889786321bd36b2d3c78bfb7d853022d5
+issue245_fixed_2.2.0,245,fixed,2.2.0,O0,Section_5_1/Cases/245.circom,computation,21b3332b6bb2db23254114b4248e181889786321bd36b2d3c78bfb7d853022d5
+issue209_buggy_2.1.6,209,buggy,2.1.6,O0,Section_5_1/Cases/209.circom,computation,5ecee508822a8aae21033d116637c712f238d68acdeaea59bf05310d2a43272a
+issue209_fixed_2.1.8,209,fixed,2.1.8,O0,Section_5_1/Cases/209.circom,computation,5ecee508822a8aae21033d116637c712f238d68acdeaea59bf05310d2a43272a
+issue374_buggy_2.2.2,374,buggy,2.2.2,O0,Section_5_1/Cases/374.circom,computation,196082ade4d9187ccd3d49daebea6c24a32859d1cb6ea87331b3fbd8b3bc7858
+issue374_fixed_2.2.3,374,fixed,2.2.3,O0,Section_5_1/Cases/374.circom,computation,196082ade4d9187ccd3d49daebea6c24a32859d1cb6ea87331b3fbd8b3bc7858

@@ -1,0 +1,13 @@
+case_id,case,path,compiler,optimization,checks,sha256
+AND,AND,Appendix_A/Cases/AND.circom,2.2.3,O1,computation,22f5e105924bb53e917671f9b89145700febed4efa17d43e5a407bd02577a9f7
+OR,OR,Appendix_A/Cases/OR.circom,2.2.3,O1,computation,e1541b210f773c2664c4ed099768c2e41ac13f945beb6104bb5e5cb5273b56b8
+NOT,NOT,Appendix_A/Cases/NOT.circom,2.2.3,O1,computation,3f7afb2120c932e3275ccf8423f169801720112babefbf5f3d6c091caa4cd777
+XOR,XOR,Appendix_A/Cases/XOR.circom,2.2.3,O1,computation,ec6ff4d906ce82a371e113b39e3b8856a42d3170a6688fcaf999bed7948a2411
+MultiAND4,MultiAND4,Appendix_A/Cases/MultiAND4.circom,2.2.3,O1,computation,0379666005f156f2bbbe2fb6458d6e844a759dfd06d960005ffebb8aee339970
+IsZero,IsZero,Appendix_A/Cases/IsZero.circom,2.2.3,O1,computation,b66325fb80e3740b3864832bd095318c3f49f74cef16b146d723a7c1d99e7b9c
+IsEqual,IsEqual,Appendix_A/Cases/IsEqual.circom,2.2.3,O1,computation,75f880ed364c7f2c05d8ffde3b50793a14ec21c76bb663cf06f47e47b1499751
+LessThan4,LessThan4,Appendix_A/Cases/LessThan4.circom,2.2.3,O1,computation,59776f8ad3a692575b1be5b1c77c2f7f1b8e24c08860fe286e21b57688e4a20a
+GreaterThan4,GreaterThan4,Appendix_A/Cases/GreaterThan4.circom,2.2.3,O1,computation,b1d1fef495b9a75076d50a2b02488bcadaafb2b63a715f68611192eb561b0486
+Bits2Num4,Bits2Num4,Appendix_A/Cases/Bits2Num4.circom,2.2.3,O1,computation,acdaecb4a671bc0b566bb371fdce8aae994c3b2758e8eabd12cff1fbe60f3662
+Mux1,Mux1,Appendix_A/Cases/Mux1.circom,2.2.3,O1,computation,4aba35a39e6c61ea3013ffc3324e1ae52aa92d26fed122827992dec3e1778fe9
+Switcher,Switcher,Appendix_A/Cases/Switcher.circom,2.2.3,O1,computation,8e715e5882012f12a96d12f8d0822b9e1ca618b793416197541e4494228a0326

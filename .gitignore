@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+Tool/CirTV/temp_file/
+**/rerun_results/
+**/rerun_baselines/
+cvc5-source/
+cvc5-local/
+Tool/dependencies/AstBuilder_source/target/

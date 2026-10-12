@@ -1,0 +1,373 @@
+{
+  "points": [
+    {
+      "case_id": "picusentry_979e2e11ea3f65ce",
+      "display_name": "circomlib-ml-adb9edd/mnist_test",
+      "stage": "constraint",
+      "signals": "798016",
+      "seconds": 689.2818764520343,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_0a025fe14b9b9545",
+      "display_name": "hydra-2010a65/hydra-s1",
+      "stage": "constraint",
+      "signals": "79933",
+      "seconds": 1351.6880720660556,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_be0e040065b23608",
+      "display_name": "hermez-network-9a696e3-fixed/test-fee-tx",
+      "stage": "constraint",
+      "signals": "33897",
+      "seconds": 470.11975646798965,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_14d6dce2a83d5497",
+      "display_name": "iden3-core-56a08f9/auth",
+      "stage": "constraint",
+      "signals": "86184",
+      "seconds": 1268.8683887289371,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_22917bdfb4b71d1f",
+      "display_name": "iden3-core-56a08f9/authTest",
+      "stage": "constraint",
+      "signals": "86184",
+      "seconds": 1259.5219368430553,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_49a75549d2494a82",
+      "display_name": "iden3-core-56a08f9/authWithRelayTest",
+      "stage": "constraint",
+      "signals": "98522",
+      "seconds": 1460.8105975979706,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_61757b9162204ce1",
+      "display_name": "iden3-core-56a08f9/idOwnershipBySignatureTest",
+      "stage": "constraint",
+      "signals": "40740",
+      "seconds": 505.19813834899105,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_d684121a47ab5f94",
+      "display_name": "iden3-core-56a08f9/idOwnershipBySignatureWithRelayTest",
+      "stage": "constraint",
+      "signals": "53062",
+      "seconds": 789.9889398929663,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_c52b6604d20cd61b",
+      "display_name": "iden3-core-56a08f9/stateTransition",
+      "stage": "constraint",
+      "signals": "87915",
+      "seconds": 1306.0152098879917,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_9d9715851e595019",
+      "display_name": "iden3-core-56a08f9/stateTransitionTest",
+      "stage": "constraint",
+      "signals": "87915",
+      "seconds": 1288.621615207987,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_79c6e04a78317a33",
+      "display_name": "maci-9b1b1a6-fixed/performChecksBeforeUpdate_test",
+      "stage": "constraint",
+      "signals": "66589",
+      "seconds": 1170.0433107550489,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_638459d6445216bb",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_large",
+      "stage": "constraint",
+      "signals": "363794",
+      "seconds": 59.85667694197036,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_638459d6445216bb",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_large",
+      "stage": "computation",
+      "signals": "363794",
+      "seconds": 53.734647398930974,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_de127432e247bb6e",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_medium",
+      "stage": "constraint",
+      "signals": "361445",
+      "seconds": 59.690494677983224,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_de127432e247bb6e",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_medium",
+      "stage": "computation",
+      "signals": "361445",
+      "seconds": 51.7078448330285,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_ca1d61ff210cbae4",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_small",
+      "stage": "constraint",
+      "signals": "360662",
+      "seconds": 59.912176628015004,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_ca1d61ff210cbae4",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_small",
+      "stage": "computation",
+      "signals": "360662",
+      "seconds": 52.16625678399578,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_59e9d7891b5627ec",
+      "display_name": "maci-9b1b1a6-fixed/updateStateTree_test",
+      "stage": "constraint",
+      "signals": "72473",
+      "seconds": 1247.4323659769725,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_5a84c3bf25d44726",
+      "display_name": "maci-9b1b1a6-fixed/batchUpdateStateTree_medium",
+      "stage": "constraint",
+      "signals": "371308",
+      "seconds": 179.83045754907653,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_8a21fc0a8f081f6e",
+      "display_name": "maci-9b1b1a6-fixed/batchUpdateStateTree_small",
+      "stage": "constraint",
+      "signals": "357967",
+      "seconds": 184.00012759200763,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_f607f461f91bc626",
+      "display_name": "maci-9b1b1a6-fixed/batchUpdateStateTree_test",
+      "stage": "constraint",
+      "signals": "293447",
+      "seconds": 323.9545795599697,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_84d4e0152202578c",
+      "display_name": "keccak256-circom-af3e898/absorb_test",
+      "stage": "constraint",
+      "signals": "2248896",
+      "seconds": 24.052590623963624,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_84d4e0152202578c",
+      "display_name": "keccak256-circom-af3e898/absorb_test",
+      "stage": "computation",
+      "signals": "2248896",
+      "seconds": 11.979168794001453,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_502bc47473792374",
+      "display_name": "keccak256-circom-af3e898/final_test",
+      "stage": "constraint",
+      "signals": "2253232",
+      "seconds": 22.972028085030615,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_502bc47473792374",
+      "display_name": "keccak256-circom-af3e898/final_test",
+      "stage": "computation",
+      "signals": "2253232",
+      "seconds": 11.452559808967635,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_a7fdcf9628e95ca1",
+      "display_name": "keccak256-circom-af3e898/keccak_256_256_test",
+      "stage": "constraint",
+      "signals": "2255600",
+      "seconds": 21.60379898606334,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_a7fdcf9628e95ca1",
+      "display_name": "keccak256-circom-af3e898/keccak_256_256_test",
+      "stage": "computation",
+      "signals": "2255600",
+      "seconds": 11.202501608990133,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_8ef6b3ca8920c4b3",
+      "display_name": "keccak256-circom-af3e898/keccak_32_256_test",
+      "stage": "constraint",
+      "signals": "2254928",
+      "seconds": 21.244613263988867,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_8ef6b3ca8920c4b3",
+      "display_name": "keccak256-circom-af3e898/keccak_32_256_test",
+      "stage": "computation",
+      "signals": "2254928",
+      "seconds": 11.115909608080983,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_016c9c03250807a4",
+      "display_name": "keccak256-circom-af3e898/keccakf_test",
+      "stage": "constraint",
+      "signals": "2238080",
+      "seconds": 7.635171066969633,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_3d9a38b368d2211c",
+      "display_name": "ed25519-099d19c-fixed/scalarmul",
+      "stage": "modeling",
+      "signals": "5567797",
+      "seconds": 766.8686997890472,
+      "status": "OOM",
+      "time_method": "Journal realtime timestamp minus modeling progress file modification time (approximate)"
+    },
+    {
+      "case_id": "picusentry_56b033e804751580",
+      "display_name": "maci-9b1b1a6-fixed/batchUpdateStateTree_32",
+      "stage": "modeling",
+      "signals": "1161263",
+      "seconds": 428.8055028915405,
+      "status": "OOM",
+      "time_method": "Journal realtime timestamp minus modeling progress file modification time (approximate)"
+    },
+    {
+      "case_id": "picusentry_b9f3d392ef30a504",
+      "display_name": "maci-9b1b1a6-fixed/batchUpdateStateTree_32_batch16",
+      "stage": "modeling",
+      "signals": "2297479",
+      "seconds": 538.8518173694611,
+      "status": "OOM",
+      "time_method": "Journal realtime timestamp minus modeling progress file modification time (approximate)"
+    },
+    {
+      "case_id": "picusentry_4c74315efacb9bc5",
+      "display_name": "maci-9b1b1a6-fixed/batchUpdateStateTree_large",
+      "stage": "constraint",
+      "signals": "788051",
+      "seconds": 33.156436891062185,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_4c74315efacb9bc5",
+      "display_name": "maci-9b1b1a6-fixed/batchUpdateStateTree_large",
+      "stage": "computation",
+      "signals": "788051",
+      "seconds": 22.368167490931228,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_219df4205a3d3b03",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_32",
+      "stage": "constraint",
+      "signals": "559471",
+      "seconds": 37.165129311033525,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_219df4205a3d3b03",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_32",
+      "stage": "computation",
+      "signals": "559471",
+      "seconds": 32.69745327800047,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_50eefa8bd9eeb677",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_32_batch16",
+      "stage": "modeling",
+      "signals": "920288",
+      "seconds": 414.3247902393341,
+      "status": "OOM",
+      "time_method": "Journal realtime timestamp minus modeling progress file modification time (approximate)"
+    },
+    {
+      "case_id": "picusentry_5e4f73f3dc8650e5",
+      "display_name": "maci-9b1b1a6-fixed/quadVoteTally_32_batch256",
+      "stage": "modeling",
+      "signals": "11765156",
+      "seconds": 477.40693044662476,
+      "status": "OOM",
+      "time_method": "Journal realtime timestamp minus modeling progress file modification time (approximate)"
+    },
+    {
+      "case_id": "picusentry_8cf878f484004fba",
+      "display_name": "aes-circom-0784f74/gfmul_int_test",
+      "stage": "computation",
+      "signals": "154114",
+      "seconds": 165.8503050089348,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    },
+    {
+      "case_id": "picusentry_ec9634c2abab3b5a",
+      "display_name": "aes-circom-0784f74/polyval_test",
+      "stage": "constraint",
+      "signals": "618888",
+      "seconds": 347.94264469400514,
+      "status": "OOM",
+      "time_method": "Journal monotonic timestamp minus recorded checking start"
+    }
+  ]
+}
