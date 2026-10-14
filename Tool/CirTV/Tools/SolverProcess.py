@@ -1,4 +1,4 @@
-"""Isolated SMT queries: a native solver failure cannot kill the proof scheduler."""
+"""Run SMT queries in isolated processes."""
 
 import multiprocessing
 import time

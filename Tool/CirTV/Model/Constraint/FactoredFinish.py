@@ -1,4 +1,4 @@
-"""Bounded final matching and wide affine substitutions on intact term DAGs."""
+"""Finite-field constraint utilities."""
 
 import time
 

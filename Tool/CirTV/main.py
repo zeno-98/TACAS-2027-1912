@@ -46,34 +46,25 @@ def read_args():
         prog="CirTV",
         add_help=False,
         formatter_class=argparse.RawTextHelpFormatter,
-        description="CirTV: Verify Circom programs against compiler outputs (constraint/computation equivalence).",
-        epilog=(
-            "Optimization default rule (when -O0/-O1/-O2 is not provided):\n"
-            "  - version >= 2.2.0  -> O1\n"
-            "  - version < 2.2.0   -> O0\n\n"
-            "Examples:\n"
-            "  python3 main.py path/to/case.circom\n"
-            "  python3 main.py path/to/case.circom -v 2.1.8\n"
-            "  python3 main.py path/to/case.circom -v 2.2.3 -O2\n"
-            "  python3 main.py path/to/case.circom --NR --NC\n"
-        ),
+        description="Check constraint and computation equivalence for Circom compilation.",
+        epilog="Default optimization: O1 for Circom >= 2.2.0; O0 for earlier versions.",
     )
     parser.add_argument(
         "-h", "-help", "--help", action="help", help="Show this help message and exit"
     )
     parser.add_argument(
-        "circom_file_path", help="Path to the file containing the main component declaration"
+        "circom_file_path", help="Circom source with a main component"
     )
     parser.add_argument("-v", "--version", default="2.2.3", help="Circom version (default: 2.2.3)")
     optimize_group = parser.add_mutually_exclusive_group()
     optimize_group.add_argument(
-        "-O0", dest="polish", action="store_const", const="O0", help="Use optimization level O0"
+        "-O0", dest="polish", action="store_const", const="O0", help="Compiler optimization option O0"
     )
     optimize_group.add_argument(
-        "-O1", dest="polish", action="store_const", const="O1", help="Use optimization level O1"
+        "-O1", dest="polish", action="store_const", const="O1", help="Compiler optimization option O1"
     )
     optimize_group.add_argument(
-        "-O2", dest="polish", action="store_const", const="O2", help="Use optimization level O2"
+        "-O2", dest="polish", action="store_const", const="O2", help="Compiler optimization option O2"
     )
     parser.add_argument(
         "--NC", action="store_true", help="Disable computation equivalence checking"
@@ -135,10 +126,6 @@ def main():
     print(f"Verification Status: {status}")
     if manager.result.diagnostic:
         print(f"Diagnostic: {manager.result.diagnostic}")
-    if config.computation_mode == "component" and config.check_computation:
-        print(f"Component Queries: {manager.metrics.get('Component Query Count', 0)}")
-        if manager.metrics.get("Component Fallback"):
-            print(f"Component Fallback: {manager.metrics['Component Fallback']}")
     if config.print_tsv_row:
         print(format_perf_data_tsv_row(manager.perf_data))
     if config.write_csv:

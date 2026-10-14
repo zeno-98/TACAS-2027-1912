@@ -1,13 +1,4 @@
-"""Component-oriented decomposition of the existing computation miter.
-
-Each obligation uses a subset of the original computation formulas. Only
-equalities proved in earlier obligations (or main-input equalities) are cut.
-Consequently every successful obligation is a lemma under the original miter
-premises after computation-model construction. Concrete operator evaluation
-belongs to model construction; this checker adds no specification-ground facts.
-A local SAT result is inconclusive: the caller must use the original
-miter before reporting inequivalence. No component library is pre-certified.
-"""
+"""Computation-equivalence checking."""
 
 from collections import defaultdict
 from dataclasses import dataclass
@@ -125,7 +116,7 @@ class ComponentComputation:
 
     @staticmethod
     def _dependency_components(dependencies):
-        """Iterative SCC decomposition; edges point from a goal to its inputs."""
+        """Return dependency components."""
         nodes = set(dependencies)
         edges = {i: dependencies[i] & nodes for i in nodes}
         seen, order = set(), []
@@ -163,11 +154,7 @@ class ComponentComputation:
         return groups
 
     def run(self):
-        """Return True on a complete decomposition proof, None on fallback.
-
-        Timeout/unknown/resource failures propagate to the normal status path.
-        Only a dependency-ready SCC is merged when individual goals stall.
-        """
+        """Return True if verified, or None if further checking is required."""
         proved = {i for i, pair in enumerate(self.pairs) if pair.main_input}
         pending = set(range(len(self.pairs))) - proved
         required = {i for i in pending if self.pairs[i].required}

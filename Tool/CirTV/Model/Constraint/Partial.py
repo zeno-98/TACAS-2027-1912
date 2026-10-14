@@ -1,9 +1,4 @@
-"""Partial extraction: keep opaque formulas and replay premise-only bindings.
-
-No formula is discarded because polynomial extraction failed. Bindings derived
-from the convertible premise subset are applied to all original formulas as DAG
-substitutions, retaining unexpanded products. Matching is a sufficient proof.
-"""
+"""Finite-field expression utilities."""
 
 import time
 
@@ -14,11 +9,7 @@ from Model.Constraint.Polynomial import ExpansionLimit, PolynomialKeys
 
 
 class FactoredKeys:
-    """Ring identities without distributing products over nontrivial sums.
-
-    A normalized multi-term sum may become an atom in a product. This loses
-    completeness, never soundness: atom equality requires identical definitions.
-    """
+    """Finite-field expression keys."""
 
     def __init__(self, prime, limit=8192):
         self.prime, self.limit = prime, limit

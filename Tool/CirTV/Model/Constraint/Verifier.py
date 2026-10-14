@@ -1,8 +1,4 @@
-"""Sequential reverse/forward constraint checking; the caller owns the timeout.
-
-Only premises generate substitutions. A transformed SAT is confirmed against
-original formulas and original solver assertions before reporting inequivalence.
-"""
+"""Constraint-equivalence checking."""
 
 import json
 import time

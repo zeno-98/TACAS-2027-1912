@@ -57,6 +57,6 @@ For a single instance, add `--case AND` to the CirTV command or `--only-case AND
 
 ## Recorded Results
 
-`Results/Results.xlsx` records each method's status, construction/checking times in seconds, and peak memory in decimal GB. Timing cells display four decimal places while retaining the underlying precision. Table 6 presents CirTV checking times in milliseconds with one decimal place.
+`Results/Results.xlsx` records each method's status, construction/checking times in seconds, and peak memory in decimal GB. Timing cells display four decimal places while retaining the underlying precision.
 
-CirTV verifies all twelve instances. Z3 reaches the memory limit on nine and times out on three; CVC5 times out on all twelve. OOT denotes timeout and OOM denotes out of memory.
+OOT denotes timeout and OOM denotes out of memory.

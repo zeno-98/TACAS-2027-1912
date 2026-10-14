@@ -125,11 +125,9 @@ def write_csv(output: Path):
     fields = ("backend", "case", "status", "construction_s", "checking_s", "wall_s",
               "timeout_s", "memory_peak_bytes", "memory_limit_bytes")
     with (output / "results.csv").open("w", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields)
+        writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
-        for row in rows:
-            writer.writerow({key: f"{value:.4f}" if isinstance(value, float) else value
-                             for key, value in row.items()})
+        writer.writerows(rows)
 
 
 def main(backend_default=None):

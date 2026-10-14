@@ -1,4 +1,4 @@
-"""Premise-local normalization without concrete evaluation of UF applications."""
+"""Computation-model utilities."""
 
 from cvc5 import Kind
 
@@ -70,11 +70,7 @@ class PremiseNormalization:
         return self.cache[term]
 
     def prove(self, pairs):
-        """All goals must match; never use a goal equality as a premise.
-
-        Rewriting uses only unconditional premise equalities and SMT simplification.
-        Guarded definitions are deliberately excluded by the constructor.
-        """
+        """Check the supplied signal pairs."""
         proved = True
         for source, target in pairs:
             if source not in self.definitions or target not in self.definitions:

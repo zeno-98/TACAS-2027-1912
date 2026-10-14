@@ -1,8 +1,4 @@
-"""Bounded premise-derived affine elimination over a prime field.
-
-Each certificate step names a current premise and solves it for one variable.
-The checker replays the steps from the original polynomials, without SMT.
-"""
+"""Finite-field constraint utilities."""
 
 from Model.Constraint.Polynomial import ExpansionLimit
 

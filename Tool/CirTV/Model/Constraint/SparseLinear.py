@@ -1,9 +1,4 @@
-"""Premise-only sparse linear reduction before factored ring matching.
-
-Compiler substitutions supply pivot preferences, never additional premises.
-Every echelon row is replayed from its original premise before it is used.
-Nonlinear products remain factored; resource limits only leave goals unproved.
-"""
+"""Finite-field constraint utilities."""
 
 import time
 
@@ -41,11 +36,7 @@ class LinearBasis:
             raise SparseLimit()
 
     def boundary(self, keys=None, force=False):
-        """Release recomputable caches only between complete formulas.
-
-        Rows and their replay records survive. Atom definitions also survive:
-        already stored factored keys refer to their stable identifiers.
-        """
+        """Release temporary caches between formulas."""
         self.check()
         if force or self.entries - self.epoch_start >= self.max_entries // 4:
             self.cache.clear()
@@ -259,7 +250,7 @@ class LinearFactoredKeys(FactoredKeys):
 
 
 def normalized_linear(keys, formula):
-    """Recognize an affine consequence after earlier verified bindings."""
+    """Return the linear form of a constraint."""
     key = keys.key(formula)
     if key is None:
         return None

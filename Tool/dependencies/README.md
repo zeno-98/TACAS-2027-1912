@@ -4,4 +4,4 @@
 
 The Circom compiler versions bundled in `../CirTV/dependence/` come from the corresponding upstream releases at https://github.com/iden3/circom. Their source code and build instructions are available from the release tags. `Circom_LICENSE` records the upstream license. The adapted parser is distributed under the same upstream terms.
 
-The modeling and verification logic is taken from the experiment snapshot. The command-line interface uses the experimental checking strategies, and unused utilities and duplicate configuration have been removed. Bundled executable diagnostic paths have been anonymized without changing their length. `checksums.csv` lists the distributed file checksums.
+The implementation corresponds to the recorded experiments. `checksums.csv` lists the bundled executable checksums.

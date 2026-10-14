@@ -1,8 +1,4 @@
-"""Finalize one computation model after all component connections are known.
-
-Only unconditional definitions in this model supply constants. No source/target
-equalities, proved cuts, constraint relations, or solver answers are consulted.
-"""
+"""Finalize computation-model constants."""
 
 from collections import defaultdict, deque
 

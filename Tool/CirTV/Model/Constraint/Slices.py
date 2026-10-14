@@ -1,4 +1,4 @@
-"""Goal-directed premise subsets: only UNSAT discharges a goal."""
+"""Constraint-query utilities."""
 
 from collections import defaultdict
 

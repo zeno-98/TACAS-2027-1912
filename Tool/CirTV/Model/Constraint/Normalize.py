@@ -1,15 +1,10 @@
-"""Experimental premise-derived alias substitution before SMT.
-
-If P entails all bindings used by sigma, UNSAT(sigma(P and not G))
-proves P => G. A SAT result requires confirmation against the original query.
-Do not import bindings from the opposite verification direction.
-"""
+"""Constraint-model utilities."""
 
 from cvc5 import Kind
 
 
 def normalize_query(solver, keys, premises, goals):
-    """Use an already prepared ContextPolynomialKeys for precisely these premises."""
+    """Prepare the constraint query."""
     representatives = {index: term for term, index in keys.variables.items()}
     source, target = [], []
     for term, index in keys.variables.items():

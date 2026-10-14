@@ -19,6 +19,13 @@ TOOL = Path(__file__).resolve().parents[1]
 ROOT = TOOL.parent
 CIRTV = TOOL / "CirTV"
 MEMORY_BYTES = 16_000_000_000
+RESULT_FIELDS = (
+    "case_id", "case", "issue", "variant", "compiler", "optimization", "outcome",
+    "compile_status", "model_status", "compile_s", "modeling_s",
+    "constraint_status", "constraint_checking_s", "computation_status",
+    "computation_checking_s", "memory_peak_bytes", "memory_limit_bytes", "oom_kill",
+    "source_path", "skip_reason", "diagnostic", "signals", "signal_count_method",
+)
 sys.path.insert(0, str(CIRTV))
 
 
@@ -64,8 +71,11 @@ def compile_case(case, directory):
     (directory / "compiler_stderr.log").write_text(completed.stderr)
     match = re.search(r"template instances:\s*(\d+)", completed.stdout, re.IGNORECASE)
     instances = int(match.group(1)) if match else "N/A"
+    labels = re.search(r"labels:\s*(\d+)", completed.stdout, re.IGNORECASE)
     result = {"status": "COMPILED" if completed.returncode == 0 else "COMPILE_ERROR",
               "compile_s": time.monotonic() - started,
+              "signals": int(labels.group(1)) - 1 if labels else case.get("signals", ""),
+              "signal_count_method": "compiler_labels" if labels else case.get("signal_count_method", ""),
               "metrics": {"template instances": instances,
                           "Compile Passed": completed.returncode == 0}}
     solver_tasks.atomic_json(directory / "compile.json", result)
@@ -174,6 +184,38 @@ def run_case(case, directory, modeling_limit):
         "oom_kill": int(oom), "events": events})
 
 
+def normalize_record(record):
+    row = {key: record.get(key, "") for key in RESULT_FIELDS}
+    row["case"] = record.get("case") or record.get("display_name") or record["case_id"]
+    row["source_path"] = record.get("source_path") or record.get("path", "")
+    for stage in ("constraint", "computation"):
+        key = stage + "_checking_s"
+        if row[key] in ("", None):
+            row[key] = record.get(stage + "_s", "")
+    return row
+
+
+def outcome(case, model, results, compilation, memory):
+    if case.get("supported") == "no":
+        return "SKIPPED_" + (case.get("skip_reason") or "UNSUPPORTED")
+    statuses = [model.get("status", "NOT_RUN")] + [
+        results[stage].get("status", "NOT_RUN") for stage in case["checks"]
+    ]
+    if statuses == ["MODELED"] + ["VERIFIED"] * len(case["checks"]):
+        return "VERIFIED"
+    timeout = "TIMEOUT" in statuses
+    oom = int(memory.get("oom_kill", 0) or 0) > 0 or "MEMORY_LIMIT" in statuses
+    if timeout and oom:
+        return "TIMEOUT_AND_OOM"
+    if oom:
+        return "OOM"
+    if timeout:
+        return "TIMEOUT"
+    if compilation.get("status") == "COMPILE_ERROR":
+        return "COMPILE_ERROR"
+    return next((status for status in statuses if status not in ("MODELED", "VERIFIED", "NOT_RUN")), "NOT_RUN")
+
+
 def summarize(output):
     rows = []
     for file in sorted((output / "runs").glob("*/*/case.json")):
@@ -181,23 +223,31 @@ def summarize(output):
         case = read(file)
         model = read(d / "model.json")
         compilation = read(d / "compile.json")
-        row = {"case_id": case["case_id"], "optimization": case["optimization"],
-               "compiler": case["compiler"], "compile_status": compilation.get("status", "NOT_RUN"),
+        memory = read(d / "memory.json")
+        row = {**case, "compile_status": compilation.get("status", "NOT_RUN"),
                "compile_s": compilation.get("compile_s", ""),
                "model_status": model.get("status", "NOT_RUN"), "modeling_s": model.get("modeling_s", "")}
+        results = {}
         for stage in ("constraint", "computation"):
             result = read(d / stage / "result.json")
+            results[stage] = result
             row[stage + "_status"] = result.get("status", "NOT_RUN")
             row[stage + "_checking_s"] = result.get("checking_s", "")
-        row.update(read(d / "memory.json"))
-        row = {k:v for k,v in row.items() if k != "events"}
-        rows.append(row)
+        row.update(memory)
+        row["memory_limit_bytes"] = memory.get("memory_limit_bytes", MEMORY_BYTES)
+        row["signals"] = compilation.get("signals", case.get("signals", ""))
+        row["signal_count_method"] = compilation.get("signal_count_method", case.get("signal_count_method", ""))
+        row["outcome"] = outcome(case, model, results, compilation, memory)
+        row["diagnostic"] = " | ".join(dict.fromkeys(
+            item["diagnostic"] for item in (model, results["constraint"], results["computation"])
+            if item.get("diagnostic")
+        ))
+        rows.append(normalize_record(row))
     if rows:
-        fields = list(dict.fromkeys(k for r in rows for k in r))
         with (output / "results.csv").open("w", newline="") as stream:
-            writer = csv.DictWriter(stream, fieldnames=fields)
+            writer = csv.DictWriter(stream, fieldnames=RESULT_FIELDS, lineterminator="\n")
             writer.writeheader()
-            writer.writerows([{k:(f"{v:.4f}" if isinstance(v, float) else v) for k,v in r.items()} for r in rows])
+            writer.writerows(rows)
 
 
 def main(manifest_default=None, seconds_default=1800, modeling_default=1800):
@@ -230,15 +280,18 @@ def main(manifest_default=None, seconds_default=1800, modeling_default=1800):
     if not selected:
         parser.error("No matching case")
     for row in selected:
-        if row.get("supported") == "no":
-            print(row['case_id'] + ": unsupported input-dependent control flow or indexing", flush=True)
-            continue
         for opt in args.optimizations or [row.get('optimization', 'O1')]:
             case = dict(row, optimization=opt, id=row['case_id'],
                         checks=row.get('checks', 'constraint,computation').split(','))
             directory = output / "runs" / opt / row['case_id']
             if (directory / "case.json").exists():
                 parser.error(f"Output already contains this instance: {directory}; use a new output directory")
+            if row.get("supported") == "no":
+                directory.mkdir(parents=True, exist_ok=True)
+                solver_tasks.atomic_json(directory / "case.json", case)
+                summarize(output)
+                print(row['case_id'] + ": unsupported input-dependent control flow or indexing", flush=True)
+                continue
             run_case(case, directory, args.modeling_seconds)
             summarize(output)
             print(f"{row['case_id']} {opt}: {read(directory / 'model.json').get('status', 'COMPILE_ERROR')}", flush=True)

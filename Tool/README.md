@@ -133,7 +133,7 @@ python Appendix_A/run_baseline_z3.py --only-case AND --output /tmp/cirtv-baselin
 
 The Section 5.2 runner skips known unsupported programs. New outputs are separate from the recorded results. Each experiment folder describes its cases, resource limits, and result files.
 
-The experiment runners impose a 16,000,000,000-byte physical-memory limit from AST/model construction through verification. Compilation is outside the limit. They construct one model and reuse it for both checks; the two directions of constraint equivalence share one outer time limit. Swap is not disabled. The direct CLI's optional address-space limit does not reproduce this physical-memory policy.
+The experiment runners impose a 16,000,000,000-byte physical-memory limit from AST/model construction through verification, excluding compilation. The two directions of constraint equivalence share one time limit. The direct CLI's optional address-space limit is distinct from this physical-memory limit.
 
 CirTV currently does not support input-dependent loop counts or array indices. The supplied experiments use the default BN128 prime.
 

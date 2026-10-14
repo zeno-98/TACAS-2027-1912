@@ -1,4 +1,4 @@
-"""Experimental proof-preserving normalization and batching; no CirTV edits."""
+"""Finite-field polynomial utilities."""
 
 from cvc5 import Kind
 
@@ -93,7 +93,7 @@ class PolynomialKeys:
 
 
 class ContextPolynomialKeys(PolynomialKeys):
-    """Use only variable equalities/constants entailed by this direction's premises."""
+    """Polynomial keys for the supplied premises."""
 
     def prepare(self, premises):
         self.parent = {}

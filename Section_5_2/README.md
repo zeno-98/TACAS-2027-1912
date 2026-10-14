@@ -51,4 +51,4 @@ Case IDs and names are listed in `Benchmarks/manifest.csv`. The runner skips kno
 - **Other unsuccessful instances**: reach time or memory limits.
 - **Overall success**: requires successful modeling and both equivalence checks. Rates use all 458 compilable programs as the denominator.
 
-The detailed stage results and time statistics are described in [Results/README.md](Results/README.md).
+Result fields are described in [Results/README.md](Results/README.md).
