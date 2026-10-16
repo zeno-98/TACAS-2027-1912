@@ -1,3 +1,9 @@
+if __package__ in (None, ""):
+    import sys
+    from pathlib import Path
+
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 import time
 from Basis.FrFunctionsBV import *
 from Cases.Case import Case
@@ -117,5 +123,4 @@ class AND(Case):
 
 if __name__ == '__main__':
     case = AND()
-    case.constraint_Check()
     case.computation_Check()

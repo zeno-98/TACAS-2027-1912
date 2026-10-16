@@ -9,7 +9,7 @@ This directory contains the cases, baseline models, and experimental results for
 - **`Baseline_Z3/`** and **`Baseline_CVC5/`**: manually constructed direct SMT models.
 
   - **`Basis/`**: shared modeling utilities and assembly-operation models.
-  - **`Cases/`**: the twelve case models.
+  - **`Cases/`**: the twelve case models, with one Python file per case.
   - **`main.py`**: the direct baseline entry point.
 
 - **`Results/`**: the recorded measurements and combined comparison.

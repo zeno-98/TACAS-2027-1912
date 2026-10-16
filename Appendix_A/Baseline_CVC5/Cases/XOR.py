@@ -1,3 +1,9 @@
+if __package__ in (None, ""):
+    import sys
+    from pathlib import Path
+
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 import time
 from Basis.FrElement import *
 from Basis.FrFunctionsBV import *
@@ -126,5 +132,4 @@ class XOR(Case):
 
 if __name__ == '__main__':
     case = XOR()
-    case.constraint_Check()
     case.computation_Check()

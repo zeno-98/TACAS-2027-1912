@@ -4,9 +4,14 @@ from Cases.AND import AND
 from Cases.NOT import NOT
 from Cases.OR import OR
 from Cases.XOR import XOR
-from Cases.ExtendedCases import (
-    Bits2Num4, GreaterThan4, IsEqual, IsZero, LessThan4, MultiAND4, Mux1, Switcher,
-)
+from Cases.IsZero import IsZero
+from Cases.IsEqual import IsEqual
+from Cases.LessThan4 import LessThan4
+from Cases.GreaterThan4 import GreaterThan4
+from Cases.Bits2Num4 import Bits2Num4
+from Cases.Mux1 import Mux1
+from Cases.Switcher import Switcher
+from Cases.MultiAND4 import MultiAND4
 
 
 CASES = {
@@ -19,7 +24,7 @@ CASES = {
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Run a Appendix A direct-SMT baseline")
+    parser = argparse.ArgumentParser(description="Run an Appendix A direct-SMT baseline")
     parser.add_argument("case", choices=CASES, nargs="?", default="AND")
     parser.add_argument(
         "--include-constraint", action="store_true",
